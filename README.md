@@ -13,10 +13,7 @@ the TERS finite-difference model, gives the attenuation length of the current
 front, Lambda = 2 Z0 / R, and is used to map the channel-base current over
 40,000 combinations of channel resistance and attachment time on a single GPU.
 
-**Background.** The closed-form modal solution was derived by S. Orizaga
-several years ago. This repository accompanies its systematic verification
-against the TERS finite-difference model of da Silva et al. (2026), Reviews of
-Geophysics, and its use for large GPU parameter studies.
+Background. This work began in 2022, when S. Orizaga first worked out the closed-form modal solution in handwritten notes. Those notes sat in a drawer for a few years until we picked them up again, rebuilt the derivation, and turned it into the framework presented here. This repository accompanies its verification against the TERS finite-difference model of da Silva et al. (2026, Reviews of Geophysics) and its use for large GPU parameter studies.
 
 ## Requirements
 - MATLAB (all scripts)
